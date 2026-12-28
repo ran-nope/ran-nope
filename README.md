@@ -8,6 +8,8 @@
 
 <a href="https://github.com/ran-nope/internship-tracker"><img src="./arcade-tracker.svg" width="48%" alt="Internship Tracker — full-stack app"></a> <a href="https://github.com/ran-nope/api-cinema"><img src="./arcade-http.svg" width="48%" alt="API Cinema — HTTP playground"></a>
 
+<p align="center"><a href="https://github.com/ran-nope/rag-eval-lab"><img src="./arcade-rag.svg" width="48%" alt="RAG Evaluation Lab — document Q&A"></a></p>
+
 | Project | Engineering highlights | Try it |
 |:--|:--|:--|
 | **[RAG Evaluation Lab](https://github.com/ran-nope/rag-eval-lab)** | Local RAG over a research paper with hybrid retrieval (dense + BM25), labelled evaluation (Recall@3 0.97, MRR 0.928), cited answers and measured abstention — all free/local tools. | [View repo ↗](https://github.com/ran-nope/rag-eval-lab) |
