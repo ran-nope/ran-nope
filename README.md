@@ -10,6 +10,7 @@
 
 | Project | Engineering highlights | Try it |
 |:--|:--|:--|
+| **[RAG Evaluation Lab](https://github.com/ran-nope/rag-eval-lab)** | Local RAG over a research paper with hybrid retrieval (dense + BM25), labelled evaluation (Recall@3 0.97, MRR 0.928), cited answers and measured abstention — all free/local tools. | [View repo ↗](https://github.com/ran-nope/rag-eval-lab) |
 | **[Grade Lab](https://github.com/ran-nope/grade-lab)** | Grade prediction with simple baselines, cross-school evaluation, and bootstrap intervals. | [Open lab ↗](https://grade-lab-ran-nope.streamlit.app/) |
 | **[SoundSight](https://github.com/ran-nope/SoundSight)** | Environmental sound classification with source-isolated folds and shared training and inference preprocessing. | [Try classifier ↗](https://soundsight-ran-nope.streamlit.app/) |
 | **[Internship Tracker](https://github.com/ran-nope/internship-tracker)** | Account isolation, PostgreSQL migrations, and browser tests for application workflows. | [Explore tracker ↗](https://internship-tracker-seven-alpha.vercel.app) |
